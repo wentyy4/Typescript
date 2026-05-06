@@ -1,0 +1,17 @@
+{
+  "name": "practichna-1",
+  "version": "1.0.0",
+  "description": "Basic TypeScript project for practical Git task.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
