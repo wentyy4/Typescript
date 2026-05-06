@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeScript Launch Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="TypeScript Launch Studio">
+        <span class="brand-mark">TS</span>
+        <span>Launch Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <a href="#features">Можливості</a>
+        <a href="#posts">Дані API</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Змінити тему" title="Змінити тему">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">HTML/CSS template + TypeScript</p>
+          <h1>Практична сторінка з живою інтерактивністю</h1>
+          <p class="hero-copy">
+            Адаптований односторінковий шаблон для GitHub Pages: модальні вікна,
+            scroll-події, анімації та дані з відкритого API.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" id="openDemoModal" type="button">Відкрити модальне вікно</button>
+            <a class="secondary-button" href="#posts">Переглянути API-дані</a>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+            alt="Робочий стіл з ноутбуком для веброзробки"
+          />
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Статистика проєкту">
+        <div>
+          <strong data-counter="4">0</strong>
+          <span>типи інтерактивності</span>
+        </div>
+        <div>
+          <strong data-counter="10">0</strong>
+          <span>постів з API</span>
+        </div>
+        <div>
+          <strong data-counter="2">0</strong>
+          <span>git-гілки в роботі</span>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Template features</p>
+          <h2>Шаблон доповнено TypeScript-логікою</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span>01</span>
+            <h3>Click events</h3>
+            <p>Кнопки відкривають і закривають модальні вікна, а навігація плавно прокручує сторінку.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span>02</span>
+            <h3>Scroll events</h3>
+            <p>Верхній індикатор показує прогрес перегляду сторінки під час скролу.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span>03</span>
+            <h3>Animations</h3>
+            <p>Блоки з'являються при попаданні у viewport, а лічильники плавно набирають значення.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section api-section" id="posts">
+        <div class="section-heading reveal">
+          <p class="eyebrow">JSONPlaceholder API</p>
+          <h2>Пости, завантажені через fetch</h2>
+        </div>
+        <div class="api-toolbar reveal">
+          <button class="primary-button" id="loadPosts" type="button">Завантажити пости</button>
+          <p id="postsStatus" role="status">Натисніть кнопку, щоб отримати дані.</p>
+        </div>
+        <div class="posts-grid" id="postsGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="contact-band" id="contact">
+        <div class="reveal">
+          <p class="eyebrow">Ready for GitHub Pages</p>
+          <h2>Статична сторінка готова до публікації</h2>
+        </div>
+        <button class="secondary-button" id="openContactModal" type="button">Деталі роботи</button>
+      </section>
+    </main>
+
+    <div class="modal" id="infoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-panel" role="document">
+        <button class="modal-close" id="closeModal" type="button" aria-label="Закрити модальне вікно">×</button>
+        <p class="eyebrow">TypeScript modal</p>
+        <h2 id="modalTitle">Інтерактивність працює</h2>
+        <p id="modalText">
+          Це модальне вікно відкривається через click event, а закривається кнопкою,
+          кліком по затемненню або клавішею Escape.
+        </p>
+      </div>
+    </div>
+
+    <script src="dist/index.js"></script>
+  </body>
+</html>
